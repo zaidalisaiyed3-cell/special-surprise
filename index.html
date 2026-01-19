@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Gift for Irum Api 🌙✨</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:radial-gradient(circle at bottom,#010a18,#000);
+  color:#fff;
+  overflow:hidden;
+  text-align:center;
+}
+
+/* SCREENS */
+.screen{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  padding:24px;
+  transition:all 1.5s ease;
+}
+.hidden{
+  opacity:0;
+  pointer-events:none;
+  transform:scale(1.06);
+}
+
+/* BUTTON */
+button{
+  padding:14px 36px;
+  border-radius:40px;
+  border:1px solid #ffffff55;
+  background:linear-gradient(135deg,#ffffff22,#ffffff10);
+  color:#fff;
+  font-size:16px;
+  backdrop-filter:blur(10px);
+}
+
+/* STARS */
+.star{
+  position:fixed;width:2px;height:2px;background:#fff;
+  opacity:.7;
+  animation:twinkle 4s infinite ease-in-out;
+}
+@keyframes twinkle{
+  0%,100%{opacity:.2}50%{opacity:1}
+}
+
+/* SHOOTING STARS */
+.shoot{
+  position:fixed;width:160px;height:2px;
+  background:linear-gradient(90deg,#fff,transparent);
+  animation:shoot 6s linear infinite;
+}
+@keyframes shoot{
+  0%{transform:translate(-200px,-200px);opacity:0}
+  10%{opacity:1}
+  100%{transform:translate(120vw,120vh);opacity:0}
+}
+
+/* LOVE HEARTS */
+.heart{
+  position:fixed;
+  color:#ffb6d9;
+  font-size:24px;
+  animation:rise 6s linear infinite;
+}
+@keyframes rise{
+  from{transform:translateY(100vh);opacity:0}
+  to{transform:translateY(-20vh);opacity:1}
+}
+
+/* MOON */
+#moon{
+  width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#fff,#ddd,#aaa);
+  box-shadow:0 0 100px #fff,inset -20px -20px 35px #888;
+  animation:float 6s ease-in-out infinite, glow 3s ease-in-out infinite;
+  cursor:pointer;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-28px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 80px #fff}50%{box-shadow:0 0 140px #fff}}
+
+/* CARDS */
+.card{
+  max-width:600px;
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(12px);
+  border-radius:22px;
+  padding:30px;
+  margin-bottom:25px;
+  animation:fadeUp 1.6s ease forwards;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+h2{font-family:'Playfair Display', serif;font-weight:600}
+p{line-height:1.8;font-size:16px}
+.gold{color:#ffd98e;text-shadow:0 0 12px #ffd98e}
+</style>
+</head>
+
+<body>
+<script>
+// STARS
+for(let i=0;i<80;i++){
+ let s=document.createElement("div");
+ s.className="star";
+ s.style.top=Math.random()*100+"%";
+ s.style.left=Math.random()*100+"%";
+ s.style.animationDelay=Math.random()*4+"s";
+ document.body.appendChild(s);
+}
+// SHOOTING STARS
+setInterval(()=>{
+ let sh=document.createElement("div");
+ sh.className="shoot";
+ document.body.appendChild(sh);
+ setTimeout(()=>sh.remove(),6000);
+},3000);
+// HEARTS
+setInterval(()=>{
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML="🤍";
+ h.style.left=Math.random()*100+"%";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),6000);
+},2500);
+</script>
+
+<!-- SCREEN 1 -->
+<div class="screen" id="s1">
+  <p class="gold">A luxury surprise made with pure respect & love 🤍</p>
+  <button onclick="go2()">Open Your Gift ✨</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div class="screen hidden" id="s2">
+  <div id="moon" onclick="go3()"></div>
+  <p class="gold" style="margin-top:25px">Some people are not compared to the moon…<br>the moon is compared to them 🌙</p>
+</div>
+
+<!-- SCREEN 3 -->
+<div class="screen hidden" id="s3">
+<div style="max-height:85vh;overflow-y:auto">
+<!-- CARD SECTIONS -->
+<div class="card"><h2>Beloved Sister<br>Irum Api 🤍</h2>
+<p>Since the day I saw you, I truly felt this —  
+I have never seen a girl so naturally beautiful, innocent, and pure at heart.</p></div>
+
+<div class="card"><p>You don’t try to shine, yet your presence brings calm, warmth & light. You are beautiful not just by face, but by soul.</p></div>
+
+<div class="card"><p class="gold">People admire the moon, but when I look at the moon, my heart quietly remembers you 🌙</p></div>
+
+<div class="card"><p><b>میری پیاری بہن،</b><br>آپ کی معصومیت اور سادگی دل کو سکون دے دیتی ہے۔ چاند دیکھوں تو بے اختیار آپ یاد آتی ہیں۔</p></div>
+
+<div class="card"><p>Some people are missed silently, with a smile and a full heart.</p>
+<p class="gold"><b>Miss you, my cute Api 🤍</b></p></div>
+
+<div class="card"><p>May Allah protect you from every sadness, fill your life with peace, light & success, and keep your heart pure always.</p>
+<p class="gold"><b>Ameen 🤍</b></p></div>
+
+<div class="card gold"><p>Forever proud of you,<br>your moon-like brother 🌙</p></div>
+
+<!-- SECRET SURPRISE -->
+<div class="card" id="secretCard" style="display:none; background:rgba(255,255,255,.12);">
+<h2 class="gold">🌸 Secret Surprise 🌸</h2>
+<p class="gold">Every time you see this moon, remember you are loved deeply, cherished beyond words, and nothing in this world can match your innocence and beauty. 🤍</p>
+<p class="gold">Click the moon again for infinite love magic ✨</p>
+</div>
+
+</div>
+</div>
+
+<script>
+function go2(){s1.classList.add("hidden");s2.classList.remove("hidden");}
+function go3(){
+ s2.classList.add("hidden");s3.classList.remove("hidden");
+ document.body.style.background="radial-gradient(circle at top,#0d1f3f,#000)";
+ // SECRET surprise reveal
+ let moon=document.getElementById("moon");
+ let secret=document.getElementById("secretCard");
+ moon.addEventListener("click",()=>{
+   secret.style.display="block";
+   secret.scrollIntoView({behavior:"smooth"});
+ });
+}
+</script>
+</body>
+</html>
